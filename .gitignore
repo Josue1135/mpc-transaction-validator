@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+venv/
+env/
+*.egg-info/
+
+# PyCharm
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Resultados
+resultados_investigacion_*.txt
+*.log
